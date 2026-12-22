@@ -1,0 +1,39 @@
+{
+  "name": "@local/use-fetch",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Small reusable React hook (useFetch) for fetching JSON (localpackage for development)",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "build:watch": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "clean": "rimraf dist",
+    "prepare": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=17",
+    "react-native": ">=0.64"
+  },
+  "devDependencies": {
+    "tsup": "^9.0.0",
+    "typescript": "~6.0.3",
+    "rimraf": "^6.1.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://example.com/your-repo.git"
+  },
+  "keywords": [
+    "react",
+    "react-native",
+    "hook",
+    "useFetch"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

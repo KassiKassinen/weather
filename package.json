@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
+    "@local/use-fetch": "^0.0.1",
     "expo": "~58.1.4",
     "expo-status-bar": "~58.0.6",
     "react": "19.3.0",
@@ -18,5 +19,8 @@
     "ios": "expo start --ios",
     "web": "expo start --web"
   },
-  "private": true
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ]
 }
